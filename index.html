@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Introductory Web Page</title>
+    <style>
+        /* ── Reset & base ── */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f4f7fc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 2rem 1rem;
+        }
+
+        /* ── Card container ── */
+        .page-card {
+            max-width: 900px;
+            width: 100%;
+            background: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.10);
+            overflow: hidden;
+            transition: all 0.2s ease;
+        }
+
+        /* ── Header ── */
+        .header {
+            background: linear-gradient(145deg, #0b1a3a, #1a2f5a);
+            color: #ffffff;
+            padding: 2.5rem 2.5rem 1.8rem;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.6rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 0.25rem;
+        }
+
+        .header .subhead {
+            font-size: 1.1rem;
+            font-weight: 300;
+            opacity: 0.85;
+            margin-top: 0.3rem;
+        }
+
+        .header .program-badge {
+            display: inline-block;
+            margin-top: 0.8rem;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 0.4rem 1.6rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            letter-spacing: 0.5px;
+            border: 1px solid rgba(255, 255, 255, 0.20);
+            backdrop-filter: blur(2px);
+        }
+
+        /* ── Body / content ── */
+        .content {
+            padding: 2.5rem 2.8rem 2rem;
+        }
+
+        .content section {
+            margin-bottom: 2rem;
+        }
+
+        .content section:last-of-type {
+            margin-bottom: 1.5rem;
+        }
+
+        .content h2 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #0b1a3a;
+            border-left: 5px solid #2a4a7f;
+            padding-left: 1rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .content p {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            color: #1e2a3a;
+            margin-bottom: 0.4rem;
+        }
+
+        .content ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 0.3rem;
+        }
+
+        .content ul li {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            color: #1e2a3a;
+            padding: 0.25rem 0 0.25rem 1.8rem;
+            position: relative;
+        }
+
+        .content ul li::before {
+            content: "▹";
+            color: #2a4a7f;
+            font-weight: 700;
+            position: absolute;
+            left: 0;
+        }
+
+        /* ── Footer ── */
+        .footer {
+            background: #f0f4fa;
+            padding: 1.5rem 2.8rem;
+            border-top: 1px solid #e2e8f0;
+            text-align: center;
+            font-size: 0.95rem;
+            color: #2d3a4a;
+            letter-spacing: 0.3px;
+        }
+
+        .footer .copyright {
+            font-weight: 500;
+            color: #0b1a3a;
+        }
+
+        .footer .meta {
+            margin-top: 0.3rem;
+            font-size: 0.9rem;
+            color: #5a6a7a;
+        }
+
+        /* ── Responsive ── */
+        @media (max-width: 600px) {
+            .header {
+                padding: 1.8rem 1.2rem 1.2rem;
+            }
+            .header h1 {
+                font-size: 2rem;
+            }
+            .content {
+                padding: 1.8rem 1.2rem 1rem;
+            }
+            .footer {
+                padding: 1.2rem 1.2rem;
+            }
+            .content h2 {
+                font-size: 1.2rem;
+            }
+            .content p,
+            .content ul li {
+                font-size: 0.98rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-card">
+
+        <!-- ═══ HEADER ═══ -->
+        <header class="header">
+            <h1>Gift Sillah</h1>
+            <p class="subhead">Faculty of Information &amp; Communication Technology</p>
+            <span class="program-badge">BSEM &bull; Semester 04</span>
+        </header>
+
+        <!-- ═══ BODY ═══ -->
+        <main class="content">
+
+            <!-- ── Short Bio ── -->
+            <section>
+                <h2>Short Bio</h2>
+                <p>
+                    I am a passionate and curious student currently pursuing my degree in
+                    <strong>BSEM</strong> at Limkokwing University of Creative Technology.
+                    I have always been fascinated by the intersection of technology and
+                    creativity, and I enjoy building things that are both functional and
+                    visually engaging. Outside of academics, I love exploring new design
+                    trends, reading tech blogs, and collaborating on group projects.
+                </p>
+            </section>
+
+            <!-- ── Why Web Design ── -->
+            <section>
+                <h2>Why I Study Web Design</h2>
+                <p>
+                    Web design, to me, is the perfect blend of logic and art. It allows me
+                    to solve real-world problems while expressing creativity through
+                    layout, colour, and interaction. I chose to study web design because
+                    the web is one of the most powerful platforms for communication and
+                    commerce today. Every day, I learn something new — from responsive
+                    layouts to accessibility — and I love that the field is constantly
+                    evolving. It gives me the tools to turn ideas into digital experiences
+                    that people can actually use and enjoy.
+                </p>
+            </section>
+
+            <!-- ── Career Goals ── -->
+            <section>
+                <h2>Career Goals</h2>
+                <ul>
+                    <li>
+                        <strong>Short-term:</strong> Complete my BSEM degree with a strong
+                        portfolio of web projects and secure an internship at a creative
+                        digital agency.
+                    </li>
+                    <li>
+                        <strong>Mid-term:</strong> Work as a front-end developer, specialising
+                        in user-centric design and modern JavaScript frameworks, while
+                        contributing to open-source projects.
+                    </li>
+                    <li>
+                        <strong>Long-term:</strong> Become a lead product designer or
+                        full-stack creative technologist, mentoring junior developers and
+                        building products that make a positive impact in education and
+                        community development.
+                    </li>
+                </ul>
+            </section>
+
+        </main>
+
+        <!-- ═══ FOOTER ═══ -->
+        <footer class="footer">
+            <p class="copyright">
+                &copy; Gift Sillah, BSEM, Semester 04, ID: 905005203, 2026
+            </p>
+            <p class="meta">
+                Limkokwing University of Creative Technology &bull; Sierra Leone
+            </p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
